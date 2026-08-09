@@ -1,0 +1,24 @@
+{
+  "name": "design-md-skill",
+  "owner": {
+    "name": "Adrian Rasmussen",
+    "url": "https://github.com/technicianofthesacred"
+  },
+  "metadata": {
+    "description": "Marketplace hosting the design-md skill — Google DESIGN.md design-token spec authoring, extraction, linting, and export."
+  },
+  "plugins": [
+    {
+      "name": "design-md",
+      "description": "Author, extract, lint, and export Google DESIGN.md design-token spec files. Turn an existing codebase's style (CSS vars, Tailwind) into a machine-readable spec agents can consume, or author one from a brand brief — with WCAG contrast validation.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Adrian Rasmussen",
+        "url": "https://github.com/technicianofthesacred"
+      },
+      "source": "./",
+      "category": "design",
+      "homepage": "https://github.com/technicianofthesacred/design-md-skill"
+    }
+  ]
+}

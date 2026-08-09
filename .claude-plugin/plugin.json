@@ -1,0 +1,26 @@
+{
+  "name": "design-md",
+  "version": "1.0.0",
+  "description": "Author, extract, lint, and export Google DESIGN.md design-token spec files. Turn an existing codebase's style (CSS vars, Tailwind) into a machine-readable spec agents can consume, or author one from a brand brief — with WCAG contrast validation.",
+  "author": {
+    "name": "Adrian Rasmussen",
+    "url": "https://github.com/technicianofthesacred"
+  },
+  "homepage": "https://github.com/technicianofthesacred/design-md-skill",
+  "repository": "https://github.com/technicianofthesacred/design-md-skill",
+  "license": "MIT",
+  "keywords": [
+    "design-tokens",
+    "design-system",
+    "design-md",
+    "ui",
+    "brand",
+    "wcag",
+    "accessibility",
+    "tailwind",
+    "dtcg",
+    "claude-code",
+    "agent-skills",
+    "google"
+  ]
+}
