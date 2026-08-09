@@ -102,7 +102,11 @@ report findings structurally.
 
 On Windows, the `design.md` bin name can collide with the `.md` file
 association (silent no-op or the file opens in an editor). Use the dot-free
-alias: `npx -y -p @google/design.md designmd lint DESIGN.md`.
+alias: `npx -y -p @google/design.md designmd lint DESIGN.md`. **Better on any
+machine you use offline: install globally once** — `npm install -g
+@google/design.md` — then call `designmd` directly with no network at all
+(verified 2026-08-09: npx itself hangs on Windows WSL hosts under contention;
+the global bin works instantly and fully offline).
 
 ## Pitfalls
 
